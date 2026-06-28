@@ -1,0 +1,16 @@
+post http://localhost:3000/registro
+Content-Type: application/json
+
+{
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+### otra incidencia
+post http://localhost:3000/incidencia
+Content-Type: application/json
+
+{
+  "tipo": "Hueco en la vía",
+  "descripcion": "Se reporta un hueco de gran tamaño en la calle principal que dificulta el paso de vehículos y motocicletas."
+}
